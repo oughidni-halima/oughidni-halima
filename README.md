@@ -12,7 +12,7 @@
   <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="300"/>
 </p>
 
-I am a **Full Stack Junior Developer** and a future **Software Engineer**, currently pursuing an Engineering degree in Computer Science at **Polytechnique Sousse**.
+I am a **Full Stack Developer** and a  **Software Engineer**, currently pursuing an Engineering degree in Computer Science at **Polytechnique Sousse**.
 
 Passionate about web development and software design, I build modern applications using **React, Node.js, and MongoDB**, with strong attention to:
 
